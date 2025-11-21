@@ -23,7 +23,7 @@ This project visualizes healthcare performance metrics using **Power BI** connec
 - Female patients slightly outnumber males.
 
 ---
-📬 **Created by:** linkedin.com/in/kavali-sai-prasad
+📬 **Created by:** kavali sai prasad
 
 ⭐ If you like this project, consider giving it a star on GitHub! ⭐
 
